@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#062 Education Platform — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 10 L46 19 L24 28 L2 19 Z" fill="#5eead4"/><path d="M12 24v10c0 3 5.4 6 12 6s12-3 12-6V24L24 29Z" fill="#ecfdf5"/><path d="M42 21v11" stroke="#facc15" stroke-width="3"/><circle cx="42" cy="35" r="3" fill="#facc15"/></svg>
+<div><h1><span class="num">#062</span> Education Platform</h1><small>Courses, lessons, quizzes, progress &amp; certificates — all offline</small></div>
+<span class="badge">Intermediate</span></header>
+<div id="msg" role="alert"></div>
+<nav>
+<button data-tab="courses" class="active">Courses</button>
+<button data-tab="certs">My certificates</button>
+</nav>
+<main>
+<div class="stats">
+<div><b id="stCourses">0</b><span>Courses</span></div>
+<div><b id="stLessons">0</b><span>Lessons done</span></div>
+<div><b id="stOverall">0%</b><span>Overall progress</span></div>
+<div><b id="stCerts">0</b><span>Certificates earned</span></div>
+</div>
+
+<section id="tab-courses">
+<div id="catalogue">
+<div class="toolbar">
+<input id="search" placeholder="Search courses…" aria-label="Search courses">
+<select id="levelFilter"><option value="">All levels</option><option>Beginner</option><option>Intermediate</option></select>
+</div>
+<div class="empty" id="empty" hidden><h2>No courses match</h2><p>Try a different search or level.</p></div>
+<div class="grid" id="courseGrid"></div>
+</div>
+<div id="courseView" hidden></div>
+</section>
+
+<section id="tab-certs" hidden>
+<div class="panel noprint"><h2 style="margin-top:0">Certificate name</h2>
+<p style="color:#41665f">Finish all lessons in a course and pass its quiz (at least 2 of 3) to earn a certificate. Certificates here are for personal motivation — they are not accredited qualifications.</p>
+<input class="name" id="learnerName" placeholder="Your full name" maxlength="50">
+<button id="saveName">Save name</button></div>
+<div id="certList" style="margin-top:15px"></div>
+</section>
+
+<button class="ghost noprint" id="resetBtn">Reset all progress</button>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
